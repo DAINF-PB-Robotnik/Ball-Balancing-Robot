@@ -104,6 +104,18 @@ A configuracao detalhada esta em [docs/networking.md](docs/networking.md).
 
 Este projeto ainda e uma base de desenvolvimento e experimentacao, com a parte de visao e controle em evolucao. A estrutura foi organizada para facilitar a separacao entre o codigo do hardware/servidor e a interface do usuario.
 
+## Organização
+
+**Robotnik - DAINF-PB**  
+Departamento Acadêmico de Informática - UTFPR, Campus Pato Branco.
+
+Orientador: Vinicius Pegorini
+- Aluno: Angelo Amaro
+- Aluno: Davi Benvindo
+- Aluno: Diogo Silva
+- Aluno: Guilherme Rodrigues dos Santos
+- Aluno: Renan Cescon
+
 ## Referencias
 
 * [Instructables: Ball Balancing Robot](https://www.instructables.com/Ball-Balancing-Robot/)
